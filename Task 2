@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-left"></div>
+    <div class="bottom-left"></div>
+    <div class="right-bar"></div>
+    <h3 class="level">LEVEL 1</h3>
+    <h1 class="task">TASK <span>2</span></h1>
+    <h2 class="title">LANDING PAGE</h2>
+    <p class="description">
+    </p>
+    <div class="demo">
+      <span>FOR DEMO</span>
+      <a href="#">CLICK HERE</a>
+    </div>
+  </div>
+</body>
+</html>

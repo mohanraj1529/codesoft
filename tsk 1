@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Web Developer | Designer | Student</p>
+  </header>
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="https://via.placeholder.com/150" alt="My Photo">
+    <p>Hello! I am a beginner web developer learning HTML and CSS. I love building simple and clean websites.</p>
+  </section>
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript (Basic)</li>
+      <li>Responsive Design</li>
+    </ul>
+  </section>
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website using HTML and CSS.</p>
+    </div>
+    <div class="project-card">
+      <h3>Calculator App</h3>
+      <p>Simple calculator using HTML, CSS and JavaScript.</p>
+    </div>
+  </section>
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf" download>Download My Resume</a>
+  </section>
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: example@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
